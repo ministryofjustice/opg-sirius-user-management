@@ -20,22 +20,22 @@
     </div>
   </div>
 
-  <div class="govuk-form-group">
-    <div class="moj-search">
-      <form action="{{ prefix "/users" }}" method="GET">
-        <div class="govuk-form-group">
-          <label class="govuk-label moj-search__label" for="f-search">
-            Find a user
-          </label>
+  <search class="moj-search">
+    <form action="{{ prefix "/users" }}" method="GET">
+      <div class="govuk-form-group">
+        <label class="govuk-label moj-search__label" for="f-search">
+          Find a user
+        </label>
 
+        <div class="govuk-input__wrapper moj-search__input-wrapper">
           <input class="govuk-input moj-search__input" id="f-search" name="search" type="search" value="{{ .Search }}">
+          <button type="submit" class="govuk-button moj-search__button" data-module="govuk-button">
+            Search
+          </button>
         </div>
-        <button type="submit" class="govuk-button moj-search__button" data-module="govuk-button">
-          Search
-        </button>
-      </form>
-    </div>
-  </div>
+      </div>
+    </form>
+  </search>
 
   {{ if .Users }}
   <table class="govuk-table">
